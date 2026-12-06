@@ -182,8 +182,8 @@ if command -v omniwmctl >/dev/null 2>&1; then
 	log "Setting up OmniWM"
 
 	link_if_new \
-		"$DOTFILES_DIR/omniwm/settings.toml" \
-		"$HOME/.config/omniwm/settings.toml"
+		"$DOTFILES_DIR/omniwm/settings.luau" \
+		"$HOME/.config/omniwm/settings.luau"
 else
 	log "OmniWM not installed, skipping settings links"
 fi
